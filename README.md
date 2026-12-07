@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Ananya Anindita Mishra 👋 | @ananyaanalytics
 
-### QC Manager @ Newaetate Pvt Ltd | Ex-Inventory Part Record Clerk @ Caterpillar | 7+ Yrs Exp
+### QC Manager @ Newaetate Pvt Ltd | Ex-Inventory Parts Record Analyst @ Caterpillar | 7+ Yrs Exp
 
 > From Caterpillar's Inbound Operations to E-commerce Catalog Quality — Now Building a Career in Data Analytics.
 
