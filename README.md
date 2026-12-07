@@ -31,7 +31,8 @@
 
 ### 🔄 Transition to Data Analytics
 
-**Course Completed:** Python, SQL, Advanced Excel, Power BI, SAS (MCA - GITA, Bhubaneswar 2018)
+**Course Completed:** Python, SQL, Advanced Excel, Power BI, SAS 
+**Education: (MCA - GITA,BPUT, Bhubaneswar 2018)
 
 **My Edge:** 7 years of working with real operational data makes me a different kind of Data Analyst — I know *why* data gets dirty.
 
@@ -47,7 +48,7 @@
 
 ---
 
-📍 Bengaluru | 📧 ananyamishra522@gmail.com
+📍 Bengaluru | 📧 ananyamishra9986@gmail.com
 
 <!--
 **ananyaanalytics/ananyaanalytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
