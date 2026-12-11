@@ -19,7 +19,7 @@
 - Reporting: Daily productivity reports, Weekly FPY trends, Monthly quality improvements in **Power BI & Excel**
 - Tools: CMS, PIM/ERP, Marketplace Dashboards, Power BI, Jira/Zoho, Advanced Excel
 
-#### **2. Inventory Part Record Clerk | Caterpillar Pvt Ltd | Mar 2019 - Jul 2021 | 2.4 Years**
+#### **2. Inventory Part Record Analyst | Caterpillar Pvt Ltd | Mar 2019 - Jul 2021 | 2.4 Years**
 **RAM Division - Inbound Process**
 
 - **SPM:** Cleared ASN griefs via SAP VL60, SARO, N2. Database insert/update/remove. Supported Singapore, Melbourne, Grimbergen
