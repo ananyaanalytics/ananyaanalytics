@@ -41,7 +41,7 @@
 ### 📌 Pinned Repos You Should Create
 
 1. `newaetate-catalog-quality-dashboard` - FPY & Error Rate dashboard based on your QC Manager role
-2. `【entity-caterpillar¦canonical_name=Caterpillar】-inventory-grief-analysis` - SPM/RTS/CJL/WPIP supplier analysis
+2. `Caterpillar-inventory-grief-analysis` - SPM/RTS/CJL/WPIP supplier analysis
 3. `qc-kpi-tracker-automation` - Excel to Power BI automation of your daily QC trackers
 4. `sql-supplier-performance-project`
 5. `python-inventory-data-cleaning`
