@@ -1,7 +1,7 @@
 ## Hi there 👋 I'm Ananya Anindita Mishra 👋 | @ananyaanalytics
 
 
-### Data Analyst | 7+ Yrs Operations (4.5 Yrs QC Manager @ Newaetate + 2.5 Yrs Inventory Analyst @ 【entity-Caterpillar¦canonical_name=Caterpillar】)
+### Data Analyst | 7+ Yrs Operations (4.5 Yrs QC Manager @ Newaetate + 2.5 Yrs Inventory Analyst @ Caterpillar
 
 > From Catalog Operations to Data Analytics — 7 years of turning messy operational data into clean dashboards.
 
