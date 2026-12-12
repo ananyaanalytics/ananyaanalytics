@@ -1,43 +1,42 @@
 ## Hi there 👋 I'm Ananya Anindita Mishra 👋 | @ananyaanalytics
 
-### QC Manager @ Newaetate Pvt Ltd | Ex-Inventory Parts Record Analyst @ Caterpillar | 7+ Yrs Exp
 
-> From Caterpillar's Inbound Operations to E-commerce Catalog Quality — Now Building a Career in Data Analytics.
+### Data Analyst | 7+ Yrs Operations (4.5 Yrs QC Manager @ Newaetate + 2.5 Yrs Inventory Analyst @ 【entity-Caterpillar¦canonical_name=Caterpillar】)
 
----
-
-### 💼 Work Experience - 7+ Years
-
-#### **1. Quality Control Manager | Newaetate Pvt Ltd | 4.5 Years**
-**E-commerce Catalog Operations**
-
-- Led QC for product listings: Title, Brand, Attributes, Images, Categorization, SKU/Variant/Pricing validation
-- Managed 10-step QC workflow & classified errors as Critical/Major/Minor/Image/Mapping
-- Owned & tracked KPIs: **QC Accuracy, First Pass Yield (FPY), Rejection Rate, Live Error Rate, Rework Rate, TAT**
-- Performed **RCA & CAPA** for recurring catalog errors to reduce live errors
-- Managed team workload, coaching, SOP development & cross-functional coordination with Category & Tech teams
-- Reporting: Daily productivity reports, Weekly FPY trends, Monthly quality improvements in **Power BI & Excel**
-- Tools: CMS, PIM/ERP, Marketplace Dashboards, Power BI, Jira/Zoho, Advanced Excel
-
-#### **2. Inventory Part Record Analyst | Caterpillar Pvt Ltd | Mar 2019 - Jul 2021 | 2.4 Years**
-**RAM Division - Inbound Process**
-
-- **SPM:** Cleared ASN griefs via SAP VL60, SARO, N2. Database insert/update/remove. Supported Singapore, Melbourne, Grimbergen
-- **RTS:** Resolved EDI ASN vs Lognet mismatches using Pend-7/9/1 screens. Daily/Weekly Critical Supplier Reports
-- **CJL:** Handled CAT Japan Limited invoice vs ASN mismatches (YR 47 Menu, HIST). Coordinated with Japan suppliers
-- **WPIP:** Resolved Wrong Product/Part in Package claims from IPC/CPs
+> From Catalog Operations to Data Analytics — 7 years of turning messy operational data into clean dashboards.
 
 ---
 
-### 🔄 Transition to Data Analytics
+### 💼 Work Experience - 7 Years
 
-**Course Completed:** Python, SQL, Advanced Excel, Power BI, SAS 
-**Education: (MCA - GITA,BPUT, Bhubaneswar 2018)
+**QC Manager @ Newaetate Pvt Ltd | 4.5 Yrs | Aug 2021 - Present**
+- Managed Catalog QC & Seller Quality - FPY, Rejection Rate, TAT, Price Violations for 5K+ audits
+- Led QC team, SOP development & coordination with Category & Tech teams
 
-**My Edge:** 7 years of working with real operational data makes me a different kind of Data Analyst — I know *why* data gets dirty.
+**Inventory Parts Record Analyst @ 【entity-Caterpillar¦canonical_name=Caterpillar】 | 2.5 Yrs | Mar 2019 - Jul 2021**
+- Managed inbound inventory - ASN validation, stock transactions & invoice reconciliation in SAP
+- Resolved EDI vs Lognet mismatches, coordinated with suppliers across Singapore, Melbourne & Japan
 
 ---
 
+### 🛠️ Tech Stack
+`Excel` `SQL Server` `Python` `SAS` `Power BI`
+
+### 📊 Featured Projects - 4 Dashboards
+
+| Project | Tools | Key Metrics |
+| :--- | :--- | :--- |
+| **1. Catalog QC Command Center** | Excel, Power BI | 5,000 Audits \| FPY 87.12% \| Rejection 14.38% \| TAT 1.61 hrs |
+| **2. Seller Quality Dashboard** | Excel, SQL, Python, Power BI | 1,500 Audits \| SuperCom Net 41.56% Rejection |
+| **3. Insurance Analytics Dashboard** | Excel, SQL, Power BI | 150K Policies, 75K Claims \| Premium ₹1,067M \| Loss Ratio 79.8% |
+| **4. Card Fraud Analytics** | Excel, SQL, Python, SAS, Power BI | 1K Transactions, 100 Frauds \| Loss ₹1.58M \| Precision 42% |
+
+---
+
+### 🎓 Education
+**MCA - GITA, BPUT, Bhubaneswar - 2018**
+
+📍 Bengaluru, Karnataka | Open to Data Analyst Roles
 
 ### 📌 Featured Project
 
