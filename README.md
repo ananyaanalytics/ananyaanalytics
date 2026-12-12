@@ -1,7 +1,7 @@
 ## Hi there 👋 I'm Ananya Anindita Mishra 👋 | @ananyaanalytics
 
 
-### Data Analyst | 7+ Yrs Operations (4.5 Yrs QC Manager @ Newaetate + 2.5 Yrs Inventory Analyst @ Caterpillar
+### Data Analyst | 7+ Yrs Operations (4.5 Yrs QC Manager @ Newaetate + 2.5 Yrs Inventory Analyst @ Caterpillar)
 
 > From Catalog Operations to Data Analytics — 7 years of turning messy operational data into clean dashboards.
 
@@ -9,11 +9,11 @@
 
 ### 💼 Work Experience - 7 Years
 
-**QC Manager @ Newaetate Pvt Ltd | 4.5 Yrs | Aug 2021 - Present**
+**QC Manager @ Newaetate Pvt Ltd | 4.5 Yrs | Aug 2021 - JUL 2026**
 - Managed Catalog QC & Seller Quality - FPY, Rejection Rate, TAT, Price Violations for 5K+ audits
 - Led QC team, SOP development & coordination with Category & Tech teams
 
-**Inventory Parts Record Analyst @ 【entity-Caterpillar¦canonical_name=Caterpillar】 | 2.5 Yrs | Mar 2019 - Jul 2021**
+**Inventory Parts Record Analyst @ Caterpillar | 2.5 Yrs | Mar 2019 - Jul 2021**
 - Managed inbound inventory - ASN validation, stock transactions & invoice reconciliation in SAP
 - Resolved EDI vs Lognet mismatches, coordinated with suppliers across Singapore, Melbourne & Japan
 
@@ -45,20 +45,3 @@
 Analyzed 1,500 e-commerce catalog audits across 20 sellers using Excel, SQL Server, Python, and Power BI. Built an interactive dashboard to identify rejection patterns and prioritize seller reviews.
 
 ---
-
-📍 Bengaluru | 📧 ananyamishra9986@gmail.com
-
-<!--
-**ananyaanalytics/ananyaanalytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
