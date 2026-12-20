@@ -49,3 +49,9 @@ Analyzed 1,500 e-commerce catalog audits across 20 sellers using Excel, SQL Serv
 **[Catalog QC Command Center](https://github.com/ananyaanalytics/catalog-qc-command-center)**
 
 Analyzed 5,000 e-commerce catalog audits using Excel and Power BI. Tracked first-pass yield (78.8%), rejection rate (14.38%), and average turnaround time (1.61 hours).
+
+---
+
+**[Card Fraud Analytics](https://github.com/ananyaanalytics/card-fraud-analytics)**
+
+Analyzed 1,000 card transactions, including 100 fraud cases. Tracked ₹1.58M in gross fraud loss, ₹900.62K in net fraud loss, and 42% review precision.
