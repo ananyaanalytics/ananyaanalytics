@@ -45,3 +45,5 @@
 Analyzed 1,500 e-commerce catalog audits across 20 sellers using Excel, SQL Server, Python, and Power BI. Built an interactive dashboard to identify rejection patterns and prioritize seller reviews.
 
 ---
+
+[Catalog QC Command Center](https://github.com/ananyaanalytics/catalog-qc-command-center)
